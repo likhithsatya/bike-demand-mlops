@@ -1,0 +1,614 @@
+{
+ "never": [
+  {
+   "month": "2012-01",
+   "version": 1,
+   "mae": 1398,
+   "baseline_mae": 917,
+   "mean_rentals": 3121,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.9 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-02",
+   "version": 1,
+   "mae": 1223,
+   "baseline_mae": 854,
+   "mean_rentals": 3556,
+   "drifted": [
+    "temp",
+    "hum",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.6 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-03",
+   "version": 1,
+   "mae": 1818,
+   "baseline_mae": 1300,
+   "mean_rentals": 5319,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.4 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-04",
+   "version": 1,
+   "mae": 1672,
+   "baseline_mae": 1428,
+   "mean_rentals": 5807,
+   "drifted": [
+    "temp",
+    "hum",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.2 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-05",
+   "version": 1,
+   "mae": 1666,
+   "baseline_mae": 994,
+   "mean_rentals": 6318,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.2 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-06",
+   "version": 1,
+   "mae": 1896,
+   "baseline_mae": 1046,
+   "mean_rentals": 6761,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.5 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-07",
+   "version": 1,
+   "mae": 2147,
+   "baseline_mae": 956,
+   "mean_rentals": 6568,
+   "drifted": [
+    "temp",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.9 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-08",
+   "version": 1,
+   "mae": 2199,
+   "baseline_mae": 534,
+   "mean_rentals": 6919,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.9 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-09",
+   "version": 1,
+   "mae": 2636,
+   "baseline_mae": 921,
+   "mean_rentals": 7286,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 3.5 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-10",
+   "version": 1,
+   "mae": 2457,
+   "baseline_mae": 1400,
+   "mean_rentals": 6414,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 3.3 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-11",
+   "version": 1,
+   "mae": 1564,
+   "baseline_mae": 1572,
+   "mean_rentals": 5089,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.1 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-12",
+   "version": 1,
+   "mae": 1177,
+   "baseline_mae": 1405,
+   "mean_rentals": 3991,
+   "drifted": [
+    "temp",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.6 times what it was at training",
+   "retrained": false,
+   "promoted": false
+  }
+ ],
+ "when error rises": [
+  {
+   "month": "2012-01",
+   "version": 1,
+   "mae": 1398,
+   "baseline_mae": 917,
+   "mean_rentals": 3121,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.9 times what it was at training",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-02",
+   "version": 1,
+   "mae": 1223,
+   "baseline_mae": 854,
+   "mean_rentals": 3556,
+   "drifted": [
+    "temp",
+    "hum",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.6 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-03",
+   "version": 3,
+   "mae": 1210,
+   "baseline_mae": 1300,
+   "mean_rentals": 5319,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.6 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-04",
+   "version": 4,
+   "mae": 753,
+   "baseline_mae": 1428,
+   "mean_rentals": 5807,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-05",
+   "version": 4,
+   "mae": 734,
+   "baseline_mae": 994,
+   "mean_rentals": 6318,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-06",
+   "version": 4,
+   "mae": 809,
+   "baseline_mae": 1046,
+   "mean_rentals": 6761,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-07",
+   "version": 4,
+   "mae": 716,
+   "baseline_mae": 956,
+   "mean_rentals": 6568,
+   "drifted": [
+    "temp",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-08",
+   "version": 4,
+   "mae": 462,
+   "baseline_mae": 534,
+   "mean_rentals": 6919,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-09",
+   "version": 4,
+   "mae": 814,
+   "baseline_mae": 921,
+   "mean_rentals": 7286,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-10",
+   "version": 4,
+   "mae": 1065,
+   "baseline_mae": 1400,
+   "mean_rentals": 6414,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-11",
+   "version": 4,
+   "mae": 669,
+   "baseline_mae": 1572,
+   "mean_rentals": 5089,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  },
+  {
+   "month": "2012-12",
+   "version": 4,
+   "mae": 1180,
+   "baseline_mae": 1405,
+   "mean_rentals": 3991,
+   "drifted": [
+    "temp",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": false,
+   "promoted": false
+  }
+ ],
+ "every month": [
+  {
+   "month": "2012-01",
+   "version": 1,
+   "mae": 1398,
+   "baseline_mae": 917,
+   "mean_rentals": 3121,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.9 times what it was at training",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-02",
+   "version": 1,
+   "mae": 1223,
+   "baseline_mae": 854,
+   "mean_rentals": 3556,
+   "drifted": [
+    "temp",
+    "hum",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.6 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-03",
+   "version": 3,
+   "mae": 1210,
+   "baseline_mae": 1300,
+   "mean_rentals": 5319,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.6 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-04",
+   "version": 4,
+   "mae": 753,
+   "baseline_mae": 1428,
+   "mean_rentals": 5807,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-05",
+   "version": 4,
+   "mae": 734,
+   "baseline_mae": 994,
+   "mean_rentals": 6318,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-06",
+   "version": 4,
+   "mae": 809,
+   "baseline_mae": 1046,
+   "mean_rentals": 6761,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-07",
+   "version": 4,
+   "mae": 716,
+   "baseline_mae": 956,
+   "mean_rentals": 6568,
+   "drifted": [
+    "temp",
+    "windspeed",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-08",
+   "version": 4,
+   "mae": 462,
+   "baseline_mae": 534,
+   "mean_rentals": 6919,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-09",
+   "version": 9,
+   "mae": 787,
+   "baseline_mae": 921,
+   "mean_rentals": 7286,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.8 times what it was at training",
+   "retrained": true,
+   "promoted": false
+  },
+  {
+   "month": "2012-10",
+   "version": 9,
+   "mae": 1032,
+   "baseline_mae": 1400,
+   "mean_rentals": 6414,
+   "drifted": [
+    "temp",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 2.3 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-11",
+   "version": 11,
+   "mae": 978,
+   "baseline_mae": 1572,
+   "mean_rentals": 5089,
+   "drifted": [
+    "temp",
+    "hum",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Inputs have shifted, but the error is still acceptable",
+   "retrained": true,
+   "promoted": true
+  },
+  {
+   "month": "2012-12",
+   "version": 12,
+   "mae": 1142,
+   "baseline_mae": 1405,
+   "mean_rentals": 3991,
+   "drifted": [
+    "temp",
+    "hum",
+    "windspeed",
+    "weather",
+    "day_of_year",
+    "last_week",
+    "recent_mean"
+   ],
+   "reason": "Error is 1.7 times what it was at training",
+   "retrained": true,
+   "promoted": true
+  }
+ ]
+}
